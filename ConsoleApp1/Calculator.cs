@@ -21,6 +21,18 @@ namespace ConsoleApp1
             return result;
         }
 
+        public double Multiply2(params double[] numbers)
+        {
+            double result = 1;
+
+            foreach (double number in numbers)
+            {
+                result *= number;
+            }
+
+            return result;
+        }
+
         public double Sum(params double[] numbers)
         {
             double result = 0;
