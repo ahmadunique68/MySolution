@@ -20,5 +20,17 @@ namespace ConsoleApp1
 
             return result;
         }
+
+        public double Sum(params double[] numbers)
+        {
+            double result = 0;
+
+            foreach (double number in numbers)
+            {
+                result += number;
+            }
+
+            return result;
+        }
     }
 }
