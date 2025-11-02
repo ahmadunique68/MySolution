@@ -9,13 +9,13 @@ namespace ConsoleApp1
         {            
         }
 
-        public double Subtrack(params double[] numbers)
+        public double Sum(params double[] numbers)
         {
-            double result = numbers[0];
+            double result = 0;
 
-            for (int i = 1; i <= numbers.Length -1; i++)
+            foreach (double number in numbers)
             {
-                result -= numbers[i];
+                result += number;
             }
 
             return result;
