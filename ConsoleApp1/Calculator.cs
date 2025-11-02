@@ -16,6 +16,8 @@ namespace ConsoleApp1
                 result += number;
             }
 
+            /////
+
             return result;
         }
     }
