@@ -4,9 +4,6 @@
     {
         static void Main(string[] args)
         {
-            //this is h3
-            
-            //change 1
         }
     }
 }
