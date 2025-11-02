@@ -9,13 +9,13 @@ namespace ConsoleApp1
         {            
         }
 
-        public double Sum(params double[] numbers)
+        public double Multiply(params double[] numbers)
         {
-            double result = 0;
+            double result = 1;
 
             foreach (double number in numbers)
             {
-                result += number;
+                result *= number;
             }
 
             return result;
